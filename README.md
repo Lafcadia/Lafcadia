@@ -47,3 +47,7 @@ In June 2024, I formally joined the [Tianji Literary Society](https://www.tjwxs.
 In September 2024, I became one of the co-creators of [Veritas Literary Society](https://lite.hfls.top/), serving the society as the website admin and EIC. Following the end of our first semester, Veritas soon grew into an important and influential figure and had its impact on many aspects of the students' lives in CAL Center. I became incredibly lazy and busy after 2024 and stopped programming since.
 
 In December 2026, I returned to coding with love.
+
+## Body of Work
+
+TBA.
